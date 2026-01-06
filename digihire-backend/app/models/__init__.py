@@ -1,16 +1,17 @@
-# app/models/__init__.py
-# import top-level symbols
-
-from app.models import *
+# # app/models/__init__.py
 
 from .companies import Company
 from .candidates import Candidate
 from .users import User
 from .vendors import Vendor
+
 from .assessment_vendor import AssessmentVendor
 from .assessment_candidates import AssessmentCandidate
 from .vendor_assessments import VendorAssessment
 from .assessments import Assessment
+
 from .coding_question import CodingQuestion
 from .coding_submission import CodingSubmission
 from .coding_test import CodingTest
+from .mcq_question import MCQQuestion
+

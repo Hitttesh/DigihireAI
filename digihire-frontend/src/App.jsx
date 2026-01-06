@@ -34,7 +34,8 @@ export default function App() {
           {/* ================= TEST CREATION ================= */}
           <Route path="/tests" element={<TestCreationPage />} />
           <Route path="/my-questions/:testId" element={<MyQuestionsPage />} />
-          <Route path="/view-questions/:testId" element={<ViewQuestionsPage />} />
+          <Route path="/tests/:testId/questions" element={<ViewQuestionsPage />} />
+
 
           {/* ================= CODING ================= */}
           <Route path="/coding/questions" element={<CodingQuestionListPage />} />
